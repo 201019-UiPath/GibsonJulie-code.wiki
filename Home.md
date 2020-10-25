@@ -67,7 +67,17 @@
 > > - Integrated testing, webUI, webAPIs
 > > - Develop with Windows, MacOS, Linux
 > > - Support for hosting **Remote Procedure Call** services
-> > > - [RPC](https://searchapparchitecture.techtarget.com/definition/Remote-Procedure-Call-RPC#:~:text=Remote%20Procedure%20Call%20(RPC)%20is,systems%20like%20a%20local%20system.)
+> > > - [RPC Link](https://searchapparchitecture.techtarget.com/definition/Remote-Procedure-Call-RPC#:~:text=Remote%20Procedure%20Call%20(RPC)%20is,systems%20like%20a%20local%20system.)
+> > - Cloud ready environment based configuration system
+> > - Built in **dependancy Injection**
+>>- Lightweight modular HTTP request pipeline
+>>- Host on Docker, IIS, Kestrel, etc
+>>- Integration with client-side frameworks and lib 
+>>>- Angular, Bootstrap
+
+
+
+
 
 
 
